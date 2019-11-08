@@ -2,9 +2,9 @@ A call stack is a mechanism for an interpreter (like the JavaScript interpreter 
 
 An example of call stack is below:
 function greeting() {
-   // [1] Some codes here
+   // Some codes here
    sayHi();
-   // [2] Some codes here
+   // Some codes here
 }
 function sayHi() {
    return "Hi!";
