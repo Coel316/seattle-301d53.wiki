@@ -12,6 +12,7 @@ Below is an example of using EJS:
 <body class="container">
 
 ___________________________________________________________________________
+
 To get started with EJS you need to:
 (1)  Run ejs -->>> npm install ejs
 (2)  Pass EJS a template string -->>> let ejs = require('ejs')
