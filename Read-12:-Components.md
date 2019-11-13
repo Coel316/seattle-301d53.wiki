@@ -5,11 +5,9 @@ To begin using EJS partials you need to make sure you have the proper modules in
 
 Example below:
 
-<head>
-    <% include ../partials/head %>
-</head>
-<body class="container">
+<%- partial('./partials/navbar.ejs') %>
+OR 
+<%- include('partials/partial') %>
+    <h4> Home Page</h4>
 
-<header>
-    <% include ../partials/header %>
-</header>
+
