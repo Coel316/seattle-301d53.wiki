@@ -19,6 +19,7 @@ ________________________________________________________________________________
 Every-time data is sent somewhere security is always a concern.  Server attacks usually target HTML forms.  Problems usually come from how servers handle data.
 
 Some common types of attacks:
+
 (1)  Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF) occurs when you display data sent by a user back to the user or to another user.
 (2)  SQL injection -  Perform actions on a database used by the target web site.  Terrible consequences can occur from data loss complete control of a whole website infrastructure.
 
