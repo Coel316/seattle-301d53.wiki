@@ -3,8 +3,6 @@ _____________________________________________________________________________
 To begin using EJS partials you need to make sure you have the proper modules installed by typing -->>> "npm install ejs" in the terminal.
 
 
-_____________________________________________________________________________
-
 Example below:
 
 <head>
@@ -15,5 +13,3 @@ Example below:
 <header>
     <% include ../partials/header %>
 </header>
-
-
