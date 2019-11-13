@@ -5,6 +5,7 @@ The two most important attributes are action and method.
 ____________________________________________________________________________________
 
 How is data sent (on client side):
+
 (1)  The action attribute - defines where the data gets sent.
      e.g. <form action="/somewhere_else">
 (2)  The method attribute - his attribute defines how data is sent.
